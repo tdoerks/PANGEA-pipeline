@@ -1,0 +1,49 @@
+# Nextflow files
+.nextflow*
+work/
+results/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test data
+test_data/
+*.fastq.gz
+*.fasta
+*.fa
+*.gff
+*.gbk
+
+# Databases
+databases/
+*.dmnd
+*.phr
+*.pin
+*.psq
+
+# Temporary files
+tmp/
+temp/
