@@ -45,6 +45,22 @@ cd PANGEA-pipeline
 nextflow run main.nf -profile standard,docker -stub
 ```
 
+### Testing with Public Data
+
+Get started with publicly available test data:
+
+```bash
+# Quick test with pre-assembled genomes (10 minutes)
+bash test_data_easy.sh
+nextflow run main.nf --input samplesheet_test.csv --input_mode assemblies --outdir test_results -profile standard
+
+# Full pipeline test with raw reads (1-2 hours)
+bash test_data_download.sh
+nextflow run main.nf --input samplesheet_test.csv --outdir test_results -profile standard
+```
+
+See [TEST_DATA.md](TEST_DATA.md) for detailed information on test datasets.
+
 ### Running the Pipeline
 
 #### 1. Prepare your samplesheet
